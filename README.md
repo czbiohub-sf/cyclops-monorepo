@@ -1,23 +1,10 @@
 # cyclOPS-monorepo
 
-Code for building and analyzing a multimodal perturbation atlas of 1,000 pooled
-CRISPR knockouts in A549 cells. Microscopy is non-destructive and works on living
-cells, which makes it suited to measuring how cells change across time,
-environments, and interventions. How well it resolves phenotypes, compared with
-molecular assays, has been less clear.
-
-The atlas profiles each knockout in three ways: fluorescence microscopy (42 live
-and 13 fixed markers), label-free quantitative phase imaging of the same live
-cells, and single-cell RNA sequencing (scRNA-seq). This repository holds the
-image-processing pipeline and the deep learning frameworks that interpret the
-cell-biological signatures in these ~65M single-cell profiles.
-
-At matched reagent cost, phase imaging exceeds the phenotypic resolution of both
-fluorescence imaging and scRNA-seq, and more reliably recovers higher-order
-pathway organization. Intrinsic morphology is therefore a high-precision readout
-of cellular state, and a basis for live-cell profiling of phenotypic trajectories.
-
-This code accompanies:
+This repository contains the code for a multimodal perturbation atlas of 1,000
+pooled CRISPR knockouts in A549 cells, profiled by fluorescence microscopy, label-free
+quantitative phase imaging, and single-cell RNA sequencing. It includes the
+image-processing pipeline and the deep learning models used to analyze the
+single-cell profiles. See the preprint for details:
 
 > **A multimodal perturbation atlas defines the phenotypic resolution of cellular morphology**<br>
 > Liu, Hillsley, Sekhar, et al. *bioRxiv* 2026.
