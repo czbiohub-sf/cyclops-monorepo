@@ -1,28 +1,32 @@
 # cyclOPS-monorepo
 
-Mono-repo for the cyclOPS (Optical Pooled Screening) pipelines: image processing,
-deep-learning models, organelle profiling, shared utilities, stitching, and the
-analysis notebooks behind the paper.
+This repository contains the code for a multimodal perturbation atlas of 1,000
+pooled CRISPR knockouts in A549 cells, profiled by fluorescence microscopy, label-free
+quantitative phase imaging, and single-cell RNA sequencing. It includes the
+image-processing pipeline and the deep learning models used to analyze the
+single-cell profiles. See the preprint for details:
 
+> **A multimodal perturbation atlas defines the phenotypic resolution of cellular morphology**<br>
+> Liu, Hillsley, Sekhar, et al. *bioRxiv* 2026.
+> [doi:10.64898/2026.06.01.728087](https://www.biorxiv.org/content/10.64898/2026.06.01.728087v1.abstract)
+
+## Data and resources
+
+| Resource | Contents |
+|---|---|
+| [OPS Explorer](https://biohub.ai/ops-explorer?collection=6a3f8b91-1c5e-4d3a-9b4c-f7e0a2d8b6f3) | Raw and processed screen data, viewable and downloadable |
+| [OPSin](https://opsin.apps.czbiohub.org/) | Interpretability viewer. For each perturbation, it selects the cells with the strongest phenotype and generates images of the morphological change. |
+| [Zenodo](https://zenodo.org/records/21970895) | Archived data underlying the paper's figures |
+| [ops-paper-analysis](https://github.com/czbiohub-sf/ops-paper-analysis) | Notebooks and scripts that reproduce the figures |
+
+## About this repository
 
 This monorepo contains:
 1. A set of **git submodules**, each pinning one package repo to a commit.
 2. A **[uv workspace](https://docs.astral.sh/uv/concepts/workspaces/)** root, so every
    submodule is installed editable into one shared `.venv/`.
 
-
-This repository accompanies the preprint:
-
-> [A multimodal perturbation atlas defines the phenotypic resolution of cellular morphology](https://www.biorxiv.org/content/10.64898/2026.06.01.728087v1.abstract) — bioRxiv, 2026. doi:10.64898/2026.06.01.728087
-
-## Data availability
-The processed microscopy images and CROP-Seq data can be explored, visualized, and downloaded through our OPS Explorer portal
-
-> [OPS Explorer — perturbation atlas collection](https://biohub.ai/ops-explorer?collection=6a3f8b91-1c5e-4d3a-9b4c-f7e0a2d8b6f3)
-
-The outputs of all analyses, data underlying figures, and scripts to regenerate all figures from the paper can be found in the [ops-paper-analysis](https://github.com/czbiohub-sf/ops-paper-analysis) repository.
-
-## Submodules
+### Submodules
 
 | Directory | Source | Package | Description |
 |---|---|---|---|
