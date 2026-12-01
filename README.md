@@ -1,25 +1,28 @@
 # cyclOPS-monorepo
 
-Code for the cyclOPS optical pooled screening (OPS) pipelines: image processing,
-in situ sequencing (ISS) base-calling, deep-learning models, organelle profiling,
-shared utilities, and stitching.
+This is the code behind our atlas of how switching off individual genes changes
+the look of human cells. We knock out thousands of genes in one dish, image the
+cells under a microscope, and then read a DNA barcode in each cell to learn which
+gene it lost. The code here turns those images into per-cell measurements and
+compares each gene's cells against normal cells.
+
+The paper:
 
 > **A multimodal perturbation atlas defines the phenotypic resolution of cellular morphology**<br>
 > Liu, Hillsley, Sekhar, et al. *bioRxiv* 2026.
 > [doi:10.64898/2026.06.01.728087](https://www.biorxiv.org/content/10.64898/2026.06.01.728087v1.abstract)
 
-## Resources
+## Explore the data
 
-| Resource | Link |
-|---|---|
-| Data portal: browse and download raw and processed data | [OPS Explorer](https://biohub.ai/ops-explorer?collection=6a3f8b91-1c5e-4d3a-9b4c-f7e0a2d8b6f3) |
-| Interpretability viewer: top cells and generated images per perturbation | [OPSin](https://opsin.apps.czbiohub.org/) |
-| Archived figure data | [Zenodo record 21970895](https://zenodo.org/records/21970895) |
-| Paper analysis notebooks and figure scripts | [ops-paper-analysis](https://github.com/czbiohub-sf/ops-paper-analysis) |
-
-OPSin (Optical Pooled Screening Interpretability Viewer) picks out the cells that
-carry a perturbation's signal and generates images showing how each perturbation
-changes cell morphology.
+- **[OPS Explorer](https://biohub.ai/ops-explorer?collection=6a3f8b91-1c5e-4d3a-9b4c-f7e0a2d8b6f3)**:
+  browse and download all images and results.
+- **[OPSin](https://opsin.apps.czbiohub.org/)**: pick a gene and see what cells
+  missing it look like. Gene effects are often too subtle to spot by eye, so
+  OPSin finds the cells that show the change most clearly and generates images
+  of it.
+- **[Zenodo](https://zenodo.org/records/21970895)**: the data behind each figure in the paper.
+- **[ops-paper-analysis](https://github.com/czbiohub-sf/ops-paper-analysis)**:
+  notebooks that recreate the paper's figures.
 
 ## About this repository
 
