@@ -1,28 +1,26 @@
 # cyclOPS-monorepo
 
-This is the code behind our atlas of how switching off individual genes changes
-the look of human cells. We knock out thousands of genes in one dish, image the
-cells under a microscope, and then read a DNA barcode in each cell to learn which
-gene it lost. The code here turns those images into per-cell measurements and
-compares each gene's cells against normal cells.
+Analysis code for cyclOPS, our optical pooled screening (OPS) platform. In a
+pooled CRISPR screen, thousands of gene knockouts are mixed in one well. We image
+the cells, then identify each cell's knockout by in situ sequencing of its guide
+barcode. This repository covers the full path from raw images to single-cell
+morphological profiles: image processing, barcode calling, segmentation, feature
+extraction, and embedding models.
 
-The paper:
+This code accompanies:
 
 > **A multimodal perturbation atlas defines the phenotypic resolution of cellular morphology**<br>
 > Liu, Hillsley, Sekhar, et al. *bioRxiv* 2026.
 > [doi:10.64898/2026.06.01.728087](https://www.biorxiv.org/content/10.64898/2026.06.01.728087v1.abstract)
 
-## Explore the data
+## Data and resources
 
-- **[OPS Explorer](https://biohub.ai/ops-explorer?collection=6a3f8b91-1c5e-4d3a-9b4c-f7e0a2d8b6f3)**:
-  browse and download all images and results.
-- **[OPSin](https://opsin.apps.czbiohub.org/)**: pick a gene and see what cells
-  missing it look like. Gene effects are often too subtle to spot by eye, so
-  OPSin finds the cells that show the change most clearly and generates images
-  of it.
-- **[Zenodo](https://zenodo.org/records/21970895)**: the data behind each figure in the paper.
-- **[ops-paper-analysis](https://github.com/czbiohub-sf/ops-paper-analysis)**:
-  notebooks that recreate the paper's figures.
+| Resource | Contents |
+|---|---|
+| [OPS Explorer](https://biohub.ai/ops-explorer?collection=6a3f8b91-1c5e-4d3a-9b4c-f7e0a2d8b6f3) | Raw and processed screen data, viewable and downloadable |
+| [OPSin](https://opsin.apps.czbiohub.org/) | Interpretability viewer. For each perturbation, it selects the cells with the strongest phenotype and generates images of the morphological change. |
+| [Zenodo](https://zenodo.org/records/21970895) | Archived data underlying the paper's figures |
+| [ops-paper-analysis](https://github.com/czbiohub-sf/ops-paper-analysis) | Notebooks and scripts that reproduce the figures |
 
 ## About this repository
 
