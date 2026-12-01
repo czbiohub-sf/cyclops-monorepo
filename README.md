@@ -1,11 +1,12 @@
 # cyclOPS-monorepo
 
-Analysis code for cyclOPS, our optical pooled screening (OPS) platform. In a
-pooled CRISPR screen, thousands of gene knockouts are mixed in one well. We image
-the cells, then identify each cell's knockout by in situ sequencing of its guide
-barcode. This repository covers the full path from raw images to single-cell
-morphological profiles: image processing, barcode calling, segmentation, feature
-extraction, and embedding models.
+Code for a multimodal perturbation atlas of 1,000 pooled CRISPR knockouts in A549
+cells. Each knockout is profiled by fluorescence microscopy (42 live and 13 fixed
+markers), label-free quantitative phase imaging of the same live cells, and
+single-cell RNA sequencing (scRNA-seq). The repository holds the image-processing
+pipeline and the deep learning frameworks used to interpret about 65 million
+single-cell profiles. At matched reagent cost, phase imaging exceeds the
+phenotypic resolution of both fluorescence imaging and scRNA-seq.
 
 This code accompanies:
 
